@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugirtha Jasmine M | Cyber Security Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: #0b0f19;
+            color: #e0e6f0;
+            line-height: 1.7;
+        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            padding: 60px 0 40px;
+            text-align: center;
+            border-bottom: 1px solid #2d3a4f;
+        }
+        header h1 { font-size: 2.8rem; color: #38bdf8; margin-bottom: 10px; }
+        header p { font-size: 1.2rem; color: #94a3b8; max-width: 700px; margin: 0 auto 30px; }
+        nav a {
+            color: #cbd5e1; text-decoration: none; margin: 0 18px; font-weight: 500;
+            transition: color 0.2s; padding-bottom: 4px;
+        }
+        nav a:hover { color: #38bdf8; border-bottom: 2px solid #38bdf8; }
+        section { padding: 60px 0; border-bottom: 1px solid #1e293b; }
+        section:last-of-type { border-bottom: none; }
+        h2 {
+            font-size: 2rem; color: #f1f5f9; margin-bottom: 30px; position: relative;
+            display: inline-block; padding-bottom: 8px;
+        }
+        h2::after {
+            content: ''; position: absolute; left: 0; bottom: 0; width: 60px; height: 3px;
+            background: #38bdf8; border-radius: 2px;
+        }
+        .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 30px; }
+        .skill-category h3 { color: #38bdf8; margin-bottom: 15px; font-size: 1.2rem; }
+        .skill-list { display: flex; flex-wrap: wrap; gap: 8px; }
+        .skill-tag {
+            background: #1e293b; padding: 6px 14px; border-radius: 20px; font-size: 0.9rem;
+            border: 1px solid #334155; color: #cbd5e1;
+        }
+        .experience-item { margin-bottom: 35px; }
+        .experience-item h3 { font-size: 1.3rem; color: #f1f5f9; margin-bottom: 4px; }
+        .experience-item .meta { font-size: 0.95rem; color: #38bdf8; margin-bottom: 10px; }
+        .experience-item ul { pad-ding-left: 20px; color: #b0bdd4; }
+        .experience-item li { margin-bottom: 8px; }
+        .project-item { margin-bottom: 30px; }
+        .project-item h3 { font-size: 1.2rem; color: #f1f5f9; margin-bottom: 5px; }
+        .project-item .domain { color: #38bdf8; margin-bottom: 10px; }
+        .education-item { margin-bottom: 25px; }
+        .education-item .degree { font-weight: 600; font-size: 1.1rem; color: #f1f5f9; }
+        .education-item .school { color: #94a3b8; }
+        .education-item .year { color: #38bdf8; font-size: 0.9rem; }
+        .contact-links { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 20px; }
+        .contact-links a {
+            color: #38bdf8; text-decoration: none; font-weight: 500;
+            display: inline-flex; align-items: center; gap: 6px;
+        }
+        .contact-links a:hover { text-decoration: underline; }
+        footer {
+            background: #0f172a; padding: 30px 0; text-align: center;
+            color: #64748b; font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2rem; }
+            .grid-2 { grid-template-columns: 1fr; }
+            nav a { margin: 0 10px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Sugirtha Jasmine M</h1>
+            <p>Cyber Security Trainer | Assistant Professor | VAPT & Network Security Specialist</p>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- About -->
+        <section id="about">
+            <h2>About</h2>
+            <p style="max-width: 800px; font-size: 1.05rem; color: #cbd5e1;">
+                Cyber security professional with hands‑on experience in operating system, network, and database security across Windows and non‑Windows platforms. Skilled in vulnerability assessment, penetration testing, and security auditing — including data masking, encryption, and data leakage prevention. Passionate about safeguarding systems, mitigating risks, and staying ahead of emerging threats. Currently serving as Assistant Professor at St Xaviers Catholic College of Engineering, combining academic mentorship with real‑world security expertise.
+            </p>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills">
+            <h2>Skills & Tools</h2>
+            <div class="grid-2">
+                <div class="skill-category">
+                    <h3>🔐 Security Concepts</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Encryption, Authentication & Access Control</span>
+                        <span class="skill-tag">OWASP Top 10</span>
+                        <span class="skill-tag">Web Application Vulnerabilities</span>
+                        <span class="skill-tag">Cyber Forensics</span>
+                        <span class="skill-tag">Cryptography</span>
+                        <span class="skill-tag">Incident Response</span>
+                        <span class="skill-tag">Vulnerability Assessment</span>
+                        <span class="skill-tag">Penetration Testing</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>🌐 Networking Fundamentals</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">TCP/IP, VPN, DNS, IDS/IPS, Firewall</span>
+                        <span class="skill-tag">Linux & Network Management</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>🛠️ Tools</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Wireshark</span>
+                        <span class="skill-tag">OWASP ZAP</span>
+                        <span class="skill-tag">Autopsy</span>
+                        <span class="skill-tag">Hydra</span>
+                        <span class="skill-tag">Burp Suite</span>
+                        <span class="skill-tag">Snort</span>
+                        <span class="skill-tag">Nmap</span>
+                        <span class="skill-tag">SQLMap</span>
+                        <span class="skill-tag">Nessus</span>
+                        <span class="skill-tag">Acunetix</span>
+                        <span class="skill-tag">Metasploit</span>
+                        <span class="skill-tag">Kali Linux</span>
+                        <span class="skill-tag">SE Toolkit</span>
+                        <span class="skill-tag">Password Attack Tools</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>💻 Operating Systems</h3>
+                    <div class="skill-list">
+                        <span class="skill-tag">Windows</span>
+                        <span class="skill-tag">Linux</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience">
+            <h2>Experience</h2>
+            <div class="experience-item">
+                <h3>Assistant Professor</h3>
+                <p class="meta">St Xaviers Catholic College of Engineering | Present</p>
+                <ul>
+                    <li>Deliver quality education in cyber security and related subjects</li>
+                    <li>Mentor students and facilitate academic & practical learning</li>
+                    <li>Contribute to curriculum development, student projects, and departmental activities</li>
+                </ul>
+            </div>
+            <div class="experience-item">
+                <h3>Cyber Security Trainer</h3>
+                <p class="meta">Iron Claud Technologies | 1 year</p>
+                <ul>
+                    <li>Designed and delivered training on cyber security concepts, tools, and threat detection</li>
+                    <li>Created hands‑on exercises, presentations, and training materials</li>
+                    <li>Stayed updated with latest threats, trends, and technologies to keep content relevant</li>
+                    <li>Conducted sessions in both classroom and virtual environments</li>
+                </ul>
+            </div>
+            <div class="experience-item">
+                <h3>System Admin</h3>
+                <p class="meta">LHL CBSE School | 2 years</p>
+                <ul>
+                    <li>Managed school IT infrastructure: networks, user accounts, databases, classroom tech</li>
+                    <li>Ensured security and compliance with educational regulations</li>
+                </ul>
+            </div>
+            <div class="experience-item">
+                <h3>Information Security Trainer</h3>
+                <p class="meta">Appin Technology Lab, Trivandrum | 3 years</p>
+                <ul>
+                    <li>Established enterprise‑wide information security program; identified and evaluated critical systems</li>
+                    <li>Designed security processes, performed cost‑benefit analysis on strategies</li>
+                    <li>Collaborated with external auditors for compliance audits and penetration testing</li>
+                    <li>Developed curricula and facilitated awareness training</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-item">
+                <h3>Vulnerability Detection using VAPT Tools</h3>
+                <p class="domain">Domain: Ethical Hacking & VAPT | Appin Technology Lab, Kerala</p>
+                <p style="color: #cbd5e1;">
+                    Analyzed vulnerabilities in websites using Vulnerability Assessment and Penetration Testing tools. Identified attacks including XSS, SQL injection, weak passwords, and more. Utilized multiple vulnerability scanners and exploitation tools to uncover and document security gaps.
+                </p>
+            </div>
+            <div style="margin-top: 30px;">
+                <h3 style="color: #f1f5f9; margin-bottom: 10px;">Internship</h3>
+                <p style="color: #cbd5e1;">
+                    Completed internship in Cybersecurity with hands‑on practice in VAPT, Network & Data Security, and Cyber Forensic tools at Appin Technology Lab.
+                </p>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section id="certifications">
+            <h2>Certifications</h2>
+            <div class="experience-item">
+                <h3>Diploma in Cybersecurity</h3>
+                <p class="meta">Appin Technology Lab, Trivandrum | 6 months</p>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education-item">
+                <div class="degree">M.E. in Cyber Security</div>
+                <div class="school">Noorul Islam University (Deemed University)</div>
+                <div class="year">2016 | 98%</div>
+            </div>
+            <div class="education-item">
+                <div class="degree">B.Tech in Information Technology</div>
+                <div class="school">Kalasalingam Institute of Technology (Anna University)</div>
+                <div class="year">2014 | 79%</div>
+            </div>
+            <div class="education-item">
+                <div class="degree">Diploma in Information Technology</div>
+                <div class="school">Sun Institute Of Technology</div>
+                <div class="year">2011 | 85%</div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <p style="margin-bottom: 15px; color: #cbd5e1;">
+                Nagercoil, Tamil Nadu, India
+            </p>
+            <div class="contact-links">
+                <a href="mailto:mjasmine89.it@gmail.com">📧 mjasmine89.it@gmail.com</a>
+                <a href="tel:+919344416726">📞 +91-9344416726</a>
+                <a href="[linkedin.com](https://www.linkedin.com/in/sugirtha-jasmine-m-84274ab7/)" target="_blank">🔗 LinkedIn</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            &copy; 2026 Sugirtha Jasmine M. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                const target = document.getElementById(targetId);
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
